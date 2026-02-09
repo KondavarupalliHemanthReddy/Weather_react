@@ -1,6 +1,6 @@
 
 import { useState, useEffect } from "react";
-import "./Weather.css";
+import "./weather.css";
 
 function Weather() {
 
